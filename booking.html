@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Booking | The Imperial Touch</title>
+
+<link rel="stylesheet" href="booking.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="nav-logo">
+
+<img src="images/logo.png" class="logo-img">
+
+</div>
+
+<div class="nav-links">
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="package.html">Packages</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div class="nav-right">
+
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+<a href="booking.html" class="nav-btn">
+Book Event
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="booking-hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<h1>Book Your Dream Celebration</h1>
+
+<p>
+Luxury Experiences Crafted For You
+with elegance and cinematic perfection.
+</p>
+
+</div>
+
+</section>
+
+<!-- BOOKING SECTION -->
+
+<section class="booking-section">
+
+<h2 class="section-title">
+BOOK YOUR EVENT
+</h2>
+
+<div class="booking-container">
+
+<!-- FORM -->
+
+<div class="booking-form">
+
+<form action="thankyou.html">
+
+<input type="text"
+placeholder="Full Name"
+required>
+
+<input type="email"
+placeholder="Email Address"
+required>
+
+<input type="tel"
+placeholder="Phone Number"
+required>
+
+<select id="eventType">
+
+<option>Luxury Wedding</option>
+<option>Destination Wedding</option>
+<option>Royal Palace Wedding</option>
+<option>Beach Wedding</option>
+<option>Engagement Ceremony</option>
+<option>Reception Event</option>
+<option>Birthday Celebration</option>
+<option>Corporate Event</option>
+<option>Concert & Music Show</option>
+
+</select>
+
+<select id="eventLocation">
+
+<option>Delhi</option>
+<option>Mumbai</option>
+<option>Jaipur</option>
+<option>Goa</option>
+<option>Dubai</option>
+<option>Bali</option>
+
+</select>
+
+<input type="number"
+id="guestCount"
+placeholder="Number of Guests">
+
+<input type="date">
+
+<!-- PACKAGE -->
+
+<div class="booking-group">
+
+<label>
+Choose Package
+</label>
+
+<select id="packageSelect"
+onchange="showCustomOptions();calculatePrice()">
+
+<option value="">
+Select Package
+</option>
+
+<option value="silver">
+Silver Package
+</option>
+
+<option value="gold">
+Gold Package
+</option>
+
+<option value="platinum">
+Platinum Package
+</option>
+
+<option value="custom">
+Customize Your Event
+</option>
+
+</select>
+
+</div>
+
+<!-- CUSTOM OPTIONS -->
+
+<div id="customOptions"
+class="custom-options">
+
+<h3>
+Customize Your Celebration
+</h3>
+
+<div class="custom-grid">
+
+<label>
+<input type="checkbox" class="custom-service" value="50000">
+Luxury Decoration
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="70000">
+Cinematic Photography
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="80000">
+Drone Shoots
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="100000">
+Luxury Catering
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="150000">
+Celebrity Entry
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="250000">
+Royal Palace Venue
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="40000">
+Bridal Makeup
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="60000">
+Guest Hospitality
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="90000">
+DJ & Entertainment
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="50000">
+Dance Floor Setup
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="70000">
+Luxury Floral Decor
+</label>
+
+<label>
+<input type="checkbox" class="custom-service" value="120000">
+Live Music Band
+</label>
+
+</div>
+
+</div>
+
+<textarea
+placeholder="Additional Requirements..."
+rows="6"></textarea>
+
+<!-- PRICE -->
+
+<div class="price-box">
+
+<h3>
+Estimated Budget
+</h3>
+
+<h2 id="totalPrice">
+₹0
+</h2>
+
+</div>
+
+<button type="submit"
+class="book-btn">
+
+Confirm Booking
+
+</button>
+
+</form>
+
+</div>
+
+<!-- SIDE IMAGE -->
+
+<div class="booking-image">
+
+<img src="images/p12.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process-section">
+
+<h2 class="section-title">
+OUR BOOKING PROCESS
+</h2>
+
+<div class="process-container">
+
+<div class="process-box">
+
+<h3>1</h3>
+
+<p>Consultation</p>
+
+</div>
+
+<div class="process-box">
+
+<h3>2</h3>
+
+<p>Planning</p>
+
+</div>
+
+<div class="process-box">
+
+<h3>3</h3>
+
+<p>Designing</p>
+
+</div>
+
+<div class="process-box">
+
+<h3>4</h3>
+
+<p>Execution</p>
+
+</div>
+
+<div class="process-box">
+
+<h3>5</h3>
+
+<p>Celebration</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIAL -->
+
+<section class="testimonial-section">
+
+<h2 class="section-title">
+CLIENT EXPERIENCES
+</h2>
+
+<div class="testimonial-container">
+
+<div class="testimonial-card">
+
+<p>
+“The Imperial Touch made our wedding
+absolutely magical and luxurious.”
+</p>
+
+<h4>
+- Rohan & Ananya
+</h4>
+
+</div>
+
+<div class="testimonial-card">
+
+<p>
+“Premium hospitality and flawless execution.
+Highly recommended.”
+</p>
+
+<h4>
+- Mehta Family
+</h4>
+
+</div>
+
+<div class="testimonial-card">
+
+<p>
+“Best luxury event management experience ever.”
+</p>
+
+<h4>
+- Kunal Sahu
+</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section">
+
+<h2 class="section-title">
+FREQUENTLY ASKED QUESTIONS
+</h2>
+
+<div class="faq-container">
+
+<div class="faq-item">
+
+<button class="faq-question">
+Can we customize packages?
+</button>
+
+<div class="faq-answer">
+
+<p>
+Yes, all packages can be personalized according to your event vision.
+</p>
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+Do you organize destination weddings?
+</button>
+
+<div class="faq-answer">
+
+<p>
+Yes, we organize destination weddings across India and internationally.
+</p>
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button class="faq-question">
+How much advance booking is required?
+</button>
+
+<div class="faq-answer">
+
+<p>
+We recommend booking at least 3-6 months before your event.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MINI GALLERY -->
+
+<section class="mini-gallery">
+
+<img src="images/p1.jpg">
+<img src="images/p5.jpg">
+<img src="images/p10.jpg">
+<img src="images/p15.jpg">
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-left">
+
+<img src="images/logo.png"
+class="footer-logo">
+
+<p>
+enquiry@theimperialtouch.com
+</p>
+
+<p>
++91 98301 11901
+</p>
+
+<div class="footer-social">
+
+<a href="#">
+<i class="fa-brands fa-facebook-f"></i>
+</a>
+
+<a href="#">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fa-brands fa-youtube"></i>
+</a>
+
+</div>
+
+</div>
+
+<div class="footer-right">
+
+<img src="images/footer-gallery.png"
+class="footer-gallery">
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+2026 © The Imperial Touch. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+function showCustomOptions(){
+
+let packageSelect =
+document.getElementById("packageSelect").value;
+
+let customOptions =
+document.getElementById("customOptions");
+
+if(packageSelect=="custom"){
+
+customOptions.style.display="block";
+
+}
+
+else{
+
+customOptions.style.display="none";
+
+}
+
+}
+
+function calculatePrice(){
+
+let packageType =
+document.getElementById("packageSelect").value;
+
+let total = 0;
+
+if(packageType=="silver"){
+total = 250000;
+}
+
+else if(packageType=="gold"){
+total = 500000;
+}
+
+else if(packageType=="platinum"){
+total = 1000000;
+}
+
+let customServices =
+document.querySelectorAll(".custom-service");
+
+customServices.forEach(service=>{
+
+if(service.checked){
+total += Number(service.value);
+}
+
+});
+
+document.getElementById("totalPrice").innerText =
+"₹" + total.toLocaleString();
+
+}
+
+document.querySelectorAll(".custom-service")
+.forEach(service=>{
+
+service.addEventListener("change",
+calculatePrice);
+
+});
+
+let questions =
+document.querySelectorAll(".faq-question");
+
+questions.forEach(question=>{
+
+question.addEventListener("click",()=>{
+
+let answer =
+question.nextElementSibling;
+
+if(answer.style.maxHeight){
+answer.style.maxHeight=null;
+}
+
+else{
+answer.style.maxHeight=
+answer.scrollHeight + "px";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Booking Confirmed | The Imperial Touch</title>
+
+<link rel="stylesheet" href="thankyou.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="thankyou-container">
+
+<div class="overlay"></div>
+
+<div class="thankyou-box">
+
+<!-- SUCCESS ICON -->
+
+<div class="success-icon">
+
+<i class="fa-solid fa-check"></i>
+
+</div>
+
+<!-- MESSAGE -->
+
+<h1>
+Booking Confirmed Successfully
+</h1>
+
+<p class="thankyou-text">
+
+Thank you for choosing
+<b>The Imperial Touch</b>.
+
+Our luxury event management team
+will contact you shortly to begin
+crafting your dream celebration.
+
+</p>
+
+<!-- SUMMARY -->
+
+<div class="summary-box">
+
+<h2>
+Event Summary
+</h2>
+
+<div class="summary-item">
+
+<span>Event Type</span>
+
+<p>Luxury Wedding</p>
+
+</div>
+
+<div class="summary-item">
+
+<span>Package</span>
+
+<p>Platinum Package</p>
+
+</div>
+
+<div class="summary-item">
+
+<span>Guests</span>
+
+<p>500 Guests</p>
+
+</div>
+
+<div class="summary-item">
+
+<span>Location</span>
+
+<p>Jaipur Palace</p>
+
+</div>
+
+</div>
+
+<!-- BUTTONS -->
+
+<div class="thankyou-buttons">
+
+<a href="index.html">
+Back To Home
+</a>
+
+<a href="gallery.html">
+Explore Gallery
+</a>
+
+<a href="contact.html">
+Contact Team
+</a>
+
+</div>
+
+<!-- COUNTDOWN -->
+
+<p class="redirect-text">
+
+Redirecting to homepage in
+<span id="countdown">10</span>
+seconds...
+
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+let time = 10;
+
+let countdown =
+document.getElementById("countdown");
+
+setInterval(()=>{
+
+time--;
+
+countdown.innerText = time;
+
+if(time==0){
+
+window.location.href="index.html";
+
+}
+
+},1000);
+
+</script>
+
+</body>
+</html>

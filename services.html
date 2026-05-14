@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Services | The Imperial Touch</title>
+
+<link rel="stylesheet" href="services.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="nav-logo">
+<img src="images/logo.png" class="logo-img">
+</div>
+
+<div class="nav-links">
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="package.html">Packages</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div class="nav-right">
+
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+<a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+<a href="#"><i class="fa-brands fa-youtube"></i></a>
+
+<a href="booking.html">
+<button class="nav-btn">Book Event</button>
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="services-hero">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<h1>Luxury Event Services</h1>
+
+<p>
+Crafting unforgettable celebrations with elegance,
+royalty and cinematic perfection.
+</p>
+
+</div>
+
+</section>
+
+<!-- FILTER -->
+
+<section class="filter-section">
+
+<h2 class="section-title">
+FIND YOUR PERFECT SERVICE
+</h2>
+
+<div class="search-filter-box">
+
+<input type="text"
+id="searchInput"
+placeholder="Search services..."
+onkeyup="searchServices()">
+
+<select id="serviceFilter"
+onchange="filterServices()">
+
+<option value="all">All Services</option>
+
+<option value="luxurywedding">Luxury Wedding</option>
+
+<option value="destinationwedding">Destination Wedding</option>
+
+<option value="royalpalace">Royal Palace Wedding</option>
+
+<option value="beachwedding">Beach Wedding</option>
+
+<option value="engagement">Engagement Ceremony</option>
+
+<option value="reception">Reception Event</option>
+
+<option value="birthday">Birthday Celebration</option>
+
+<option value="corporate">Corporate Event</option>
+
+<option value="concert">Concert & Music Show</option>
+
+<option value="fashion">Fashion Show</option>
+
+<option value="babyshower">Baby Shower</option>
+
+<option value="anniversary">Anniversary Celebration</option>
+
+</select>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services-page">
+
+<div class="services-container">
+
+<!-- 1 -->
+
+<div class="service-card luxurywedding">
+
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc">
+
+<div class="service-content">
+
+<h3>Luxury Wedding</h3>
+
+<p>
+Royal luxury wedding planning with premium hospitality.
+</p>
+
+<h4>Starting From ₹2,50,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 2 -->
+
+<div class="service-card destinationwedding">
+
+<img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486">
+
+<div class="service-content">
+
+<h3>Destination Wedding</h3>
+
+<p>
+Beautiful destination wedding experiences crafted luxuriously.
+</p>
+
+<h4>Starting From ₹5,00,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 3 -->
+
+<div class="service-card royalpalace">
+
+<img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3">
+
+<div class="service-content">
+
+<h3>Royal Palace Wedding</h3>
+
+<p>
+Celebrate royal weddings in luxurious palace venues.
+</p>
+
+<h4>Starting From ₹7,50,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 4 -->
+
+<div class="service-card beachwedding">
+
+<img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3">
+
+<div class="service-content">
+
+<h3>Beach Wedding</h3>
+
+<p>
+Luxury beach wedding setups with sunset aesthetics.
+</p>
+
+<h4>Starting From ₹6,00,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 5 -->
+
+<div class="service-card engagement">
+
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+
+<div class="service-content">
+
+<h3>Engagement Ceremony</h3>
+
+<p>
+Elegant engagement celebrations with premium styling.
+</p>
+
+<h4>Starting From ₹1,20,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 6 -->
+
+<div class="service-card reception">
+
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329">
+
+<div class="service-content">
+
+<h3>Reception Event</h3>
+
+<p>
+Luxury reception events with cinematic decor concepts.
+</p>
+
+<h4>Starting From ₹2,20,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 7 -->
+
+<div class="service-card birthday">
+
+<img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a">
+
+<div class="service-content">
+
+<h3>Birthday Celebration</h3>
+
+<p>
+Premium birthday parties with luxury arrangements.
+</p>
+
+<h4>Starting From ₹80,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 8 -->
+
+<div class="service-card corporate">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865">
+
+<div class="service-content">
+
+<h3>Corporate Event</h3>
+
+<p>
+Professional conferences and luxury business events.
+</p>
+
+<h4>Starting From ₹3,00,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 9 -->
+
+<div class="service-card concert">
+
+<img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a">
+
+<div class="service-content">
+
+<h3>Concert & Music Show</h3>
+
+<p>
+Luxury music concerts with premium stage production.
+</p>
+
+<h4>Starting From ₹8,00,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 10 -->
+
+<div class="service-card fashion">
+
+<img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c">
+
+<div class="service-content">
+
+<h3>Fashion Show</h3>
+
+<p>
+Runway fashion events with luxury lighting and styling.
+</p>
+
+<h4>Starting From ₹4,50,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 11 -->
+
+<div class="service-card babyshower">
+
+<img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef">
+
+<div class="service-content">
+
+<h3>Baby Shower</h3>
+
+<p>
+Elegant baby shower celebrations with aesthetic decor.
+</p>
+
+<h4>Starting From ₹90,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- 12 -->
+
+<div class="service-card anniversary">
+
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed">
+
+<div class="service-content">
+
+<h3>Anniversary Celebration</h3>
+
+<p>
+Luxury anniversary celebrations with romantic experiences.
+</p>
+
+<h4>Starting From ₹1,50,000</h4>
+
+<div class="service-buttons">
+
+<a href="gallery.html">View Gallery</a>
+
+<a href="booking.html">Book Event</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- LEFT -->
+
+<div class="footer-left">
+
+<img src="images/logo.png" class="footer-logo">
+
+<p>
+enquiry@theimperialtouch.com
+</p>
+
+<p>
++91 98301 11901
+</p>
+
+<div class="footer-social">
+
+<a href="#">
+<i class="fa-brands fa-facebook-f"></i>
+</a>
+
+<a href="#">
+<i class="fa-brands fa-instagram"></i>
+</a>
+
+<a href="#">
+<i class="fa-brands fa-youtube"></i>
+</a>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="footer-right">
+
+<img src="images/footer-gallery.png"
+class="footer-gallery">
+
+</div>
+
+</div>
+
+<!-- COPYRIGHT -->
+
+<div class="footer-bottom">
+
+<p>
+2026 © The Imperial Touch. All Rights Reserved.
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+function filterServices(){
+
+let filter =
+document.getElementById("serviceFilter").value;
+
+let cards =
+document.querySelectorAll(".service-card");
+
+cards.forEach(card=>{
+
+if(filter=="all"){
+card.style.display="block";
+}
+
+else if(card.classList.contains(filter)){
+card.style.display="block";
+}
+
+else{
+card.style.display="none";
+}
+
+});
+
+}
+
+function searchServices(){
+
+let input =
+document.getElementById("searchInput").value.toLowerCase();
+
+let cards =
+document.querySelectorAll(".service-card");
+
+cards.forEach(card=>{
+
+let text =
+card.innerText.toLowerCase();
+
+if(text.includes(input)){
+card.style.display="block";
+}
+
+else{
+card.style.display="none";
+}
+
+});
+
+}
+
+</script>
+
+</body>
+</html>

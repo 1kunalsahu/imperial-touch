@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sign Up | The Imperial Touch</title>
+
+<link rel="stylesheet" href="signup.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="signup-container">
+
+<!-- LEFT SIDE -->
+
+<div class="signup-left">
+
+<div class="overlay"></div>
+
+<div class="left-content">
+
+<h1>Create Your Luxury Experience</h1>
+
+<p>
+Join The Imperial Touch and begin
+your unforgettable celebration journey.
+</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT SIDE -->
+
+<div class="signup-right">
+
+<div class="signup-box">
+
+<img src="images/logo.png"
+class="signup-logo">
+
+<h2>Create Account</h2>
+
+<p class="signup-text">
+Register to explore premium luxury events
+</p>
+
+<!-- FORM -->
+
+<form action="login.html">
+
+<div class="input-box">
+
+<i class="fa-solid fa-user"></i>
+
+<input type="text"
+placeholder="Full Name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<i class="fa-solid fa-envelope"></i>
+
+<input type="email"
+placeholder="Email Address"
+required>
+
+</div>
+
+<div class="input-box">
+
+<i class="fa-solid fa-phone"></i>
+
+<input type="tel"
+placeholder="Phone Number"
+required>
+
+</div>
+
+<div class="input-box password-box">
+
+<i class="fa-solid fa-lock"></i>
+
+<input type="password"
+placeholder="Create Password"
+id="password"
+required>
+
+<span onclick="togglePassword()">
+
+<i class="fa-solid fa-eye"></i>
+
+</span>
+
+</div>
+
+<div class="input-box password-box">
+
+<i class="fa-solid fa-lock"></i>
+
+<input type="password"
+placeholder="Confirm Password"
+id="confirmPassword"
+required>
+
+</div>
+
+<button type="submit"
+class="signup-btn">
+
+Create Account
+
+</button>
+
+<div class="divider">
+
+<span>OR</span>
+
+</div>
+
+<button class="google-btn">
+
+<i class="fa-brands fa-google"></i>
+
+Continue With Google
+
+</button>
+
+<button class="facebook-btn">
+
+<i class="fa-brands fa-facebook-f"></i>
+
+Continue With Facebook
+
+</button>
+
+<p class="login-link">
+
+Already have an account?
+
+<a href="login.html">
+Login
+</a>
+
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function togglePassword(){
+
+let password =
+document.getElementById("password");
+
+if(password.type==="password"){
+
+password.type="text";
+
+}
+
+else{
+
+password.type="password";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
